@@ -1,0 +1,12 @@
+[project]
+name = "economic-simulator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "kagglehub>=1.0.2",
+    "pandas>=3.0.5",
+    "plotly>=6.9.0",
+    "requests>=2.34.2",
+]
